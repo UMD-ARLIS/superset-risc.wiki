@@ -6,9 +6,9 @@ User installation and usage guide:
 
 https://docs.mindsdb.com/integrations/MindsDBSageContainer/
 
-We use MindsDB docker (https://hub.docker.com/r/mindsdb/mindsdb) to run MindsDB. MindsDB is continuously evolving software, and new versions of MindsDB are released quite frequently. Be cautious when using the latest version since it may have issues/bugs in them.
+We use MindsDB docker (https://hub.docker.com/r/mindsdb/mindsdb) to run MindsDB. MindsDB is a continuously evolving software, and new versions of MindsDB are released quite frequently. Be cautious when using the latest version since it may have issues/bugs in them.
 
-We used version 2.57.0.
+For our feasibility exercise, we used version 2.57.0.
 
 ### Pulling Docker
 
@@ -21,3 +21,12 @@ We used version 2.57.0.
 ### Open MindsDB Web GUI
 
 http://localhost:47334/
+
+### Connecting to datasource ###
+
+Connect to Superset existing Postgres
+
+Connect to locally hosted Postgres
+
+### Create Predictors ###
+
